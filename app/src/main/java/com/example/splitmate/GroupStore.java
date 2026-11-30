@@ -36,7 +36,7 @@ public class GroupStore {
             Log.e("SplitMateDB", "Cannot create group", e);
             return -1;
         }
-    }n
+    }
 
     public static ArrayList<Group> getGroups() {
         ArrayList<Group> result = new ArrayList<>();
