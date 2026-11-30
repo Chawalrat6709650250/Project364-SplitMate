@@ -132,9 +132,7 @@ public class ExpenseActivity extends AppCompatActivity {
 
         item.setLayoutParams(params);
 
-        item.setBackgroundResource(
-                android.R.drawable.dialog_holo_light_frame
-        );
+        item.setBackgroundResource(R.drawable.sm_card);
 
         // Expense title
         TextView title = new TextView(this);
@@ -201,10 +199,10 @@ public class ExpenseActivity extends AppCompatActivity {
             }
 
             splitStatus.setText(sb.toString());
-            splitStatus.setTextColor(0xFF15803D);
+            splitStatus.setTextColor(getColor(R.color.success_text));
         } else {
             splitStatus.setText("⚠ ยังไม่ได้หาร");
-            splitStatus.setTextColor(0xFFB45309);
+            splitStatus.setTextColor(getColor(R.color.alert_text));
         }
 
         item.addView(splitStatus);
